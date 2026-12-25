@@ -7,7 +7,8 @@ Explore activity, sleep, stress and heart rate patterns in smartwatch data.
 Python (Pandas), SQL, Power BI
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard]
+(SmartWatch_Analysis/Dashboard.png.png)
 
 ## Steps
 1. Cleaned the raw data in Python: handled missing values, fixed data types,
